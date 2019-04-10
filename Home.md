@@ -69,3 +69,5 @@ Người tốt nghiệp trung cấp nhưng chưa có bằng tốt nghiệp THPT 
 Đối với người khuyết tật được UBND cấp tỉnh công nhận bị dị dạng, dị tật, suy giảm khả năng tự lực trong sinh hoạt và học tập do hậu quả của chất độc hoá học là con đẻ của người hoạt động kháng chiến bị nhiễm chất độc hoá học: Hiệu trưởng ĐH Luật Hà Nội xem xét, quyết định cho dự tuyển sinh vào các ngành học phù hợp với tình trạng sức khoẻ.
 
 Ngoài những điều kiện trên đây, quân nhân tại ngũ sắp hết hạn nghĩa vụ quân sự theo qui định, nếu được Thủ trưởng từ cấp trung đoàn trở lên cho phép thì được dự tuyển theo nguyện vọng cá nhân, nếu trúng tuyển phải nhập học ngay năm đó, không được bảo lưu sang năm học sau.
+
+#vietnammoi #manganhdaihoccaodang #thithptquocgia
